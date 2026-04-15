@@ -1,8 +1,7 @@
 <h1>About Me 🧑</h1>
 
 - 👋 Hi, I’m Jonathan
-- 👀 I’m interested in Blockchain development and smart contracts
-- 🌱 I’m currently learning Rust.
+- 👀 I’m interested in Blockchain, System design and Rust
 <!-- - 💞️ I’m looking to collaborate on ... -->
 - 📫 How to reach me ... twitter @jonathanjayus
 
